@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Business data (name, links, address, hours, socials) lives in src/lib/site.ts — single place to customize.
+- Mobile carousels use src/components/AutoCarousel.tsx (scroll-snap, 5s autoplay, dots, pause button, touch pause) — keeps behavior consistent.
