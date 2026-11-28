@@ -83,12 +83,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Afiação Ouro Fino — Afiação de alicates para manicure e podologia" },
       { name: "description", content: "Afiação profissional de alicates e instrumentos para manicures, pedicures e podólogos desde 2005." },
-      { name: "author", content: "Lovable" },
       { property: "og:title", content: "Afiação Ouro Fino" },
       { property: "og:description", content: "Afiação profissional de alicates e instrumentos para manicures, pedicures e podólogos desde 2005." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
       {
@@ -100,8 +98,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         rel: "stylesheet",
         href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap",
-      },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      },  
     ],
   }),
   shellComponent: RootShell,
